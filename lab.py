@@ -1,10 +1,6 @@
 """M3 · Do three directions for green take the same path?"""
 
 
-def todo(name):
-    raise NotImplementedError(f"Complete {name} in lab.py · 请在 lab.py 补全 {name}")
-
-
 def M3():
     # M3 · Do three directions for green take the same path?
 
@@ -14,8 +10,7 @@ def M3():
         return log1p(exp(-m))
 
     def pair(v):
-        # TODO pair · See README.md for the exercise.
-        return todo("pair")
+        return loss(v) - loss(0), loss(-v) - loss(0)
 
     writes = {"N": (1, 1, 0), "F": (1, -1, 0), "Q": (1, 0, 1)}
     for name, (target, code, plant) in writes.items():
